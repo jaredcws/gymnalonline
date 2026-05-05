@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#050505" />
+  <meta name="description" content="Contact Gymnal support or submit product suggestions." />
+  <title>Support | Gymnal</title>
+  <link rel="icon" href="/assets/gymnal-favicon.png" type="image/png" />
+  <link rel="apple-touch-icon" href="/assets/gymnal-favicon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="site-shell">
+    <header class="site-header" data-header>
+      <a class="brand" href="index.html" aria-label="Gymnal home">
+        <img src="assets/gymnal-wordmark.png" alt="Gymnal" class="brand-wordmark-image" />
+      </a>
+
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="index.html#features">Features</a>
+        <a href="index.html#ai">AI</a>
+        <a href="index.html#privacy">Privacy</a>
+        <a href="support.html">Support</a>
+        <a class="nav-cta" href="mailto:admin@gymnalapp.com">Contact</a>
+      </nav>
+    </header>
+
+    <main class="support-main">
+      <section class="support-hero section-pad">
+        <p class="eyebrow">Gymnal Support</p>
+
+        <h1 class="support-title">
+          Help, bugs,<br />
+          and ideas.
+        </h1>
+
+        <p class="support-intro">
+          Submit a support request or product suggestion. Your email app will open with the message filled out and addressed to Gymnal.
+        </p>
+      </section>
+
+      <section class="support-grid section-pad">
+        <article class="support-card">
+          <p class="eyebrow">Support request</p>
+          <h2>Need help?</h2>
+          <p>Use this for app issues, privacy questions, billing questions, or general support.</p>
+
+          <form class="mailto-form" data-form-type="Support Request">
+            <label>
+              Name
+              <input type="text" name="name" placeholder="Your name" required />
+            </label>
+
+            <label>
+              Email
+              <input type="email" name="email" placeholder="you@example.com" required />
+            </label>
+
+            <label>
+              Category
+              <select name="category" required>
+                <option value="">Select one</option>
+                <option>App issue</option>
+                <option>Workout logging</option>
+                <option>Programs</option>
+                <option>Gymnal AI</option>
+                <option>Billing or subscription</option>
+                <option>Privacy</option>
+                <option>Other</option>
+              </select>
+            </label>
+
+            <label>
+              Subject
+              <input type="text" name="subject" placeholder="Brief summary" required />
+            </label>
+
+            <label>
+              Message
+              <textarea name="message" rows="7" placeholder="Tell us what happened or what you need help with." required></textarea>
+            </label>
+
+            <button class="button primary form-submit" type="submit">Open email</button>
+          </form>
+        </article>
+
+        <article class="support-card suggestion-card">
+          <p class="eyebrow">Suggestions</p>
+          <h2>Have an idea?</h2>
+          <p>Suggest a feature, improvement, program type, AI insight, or workflow that would make Gymnal better.</p>
+
+          <form class="mailto-form" data-form-type="Product Suggestion">
+            <label>
+              Name
+              <input type="text" name="name" placeholder="Optional" />
+            </label>
+
+            <label>
+              Email
+              <input type="email" name="email" placeholder="Optional, if you want a reply" />
+            </label>
+
+            <label>
+              Suggestion area
+              <select name="category" required>
+                <option value="">Select one</option>
+                <option>Workout logging</option>
+                <option>Training programs</option>
+                <option>Gymnal AI</option>
+                <option>Progress tracking</option>
+                <option>Apple Health integration</option>
+                <option>App design</option>
+                <option>Other</option>
+              </select>
+            </label>
+
+            <label>
+              Idea title
+              <input type="text" name="subject" placeholder="Short idea title" required />
+            </label>
+
+            <label>
+              Suggestion
+              <textarea name="message" rows="7" placeholder="Describe the feature or improvement." required></textarea>
+            </label>
+
+            <button class="button secondary form-submit" type="submit">Open email</button>
+          </form>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <a class="footer-brand" href="index.html" aria-label="Gymnal home">
+          <img src="assets/gymnal-wordmark.png" alt="Gymnal" class="footer-wordmark-image" />
+        </a>
+        <p>Gymnal, LLC<br />Ankeny, IA</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="mailto:admin@gymnalapp.com">admin@gymnalapp.com</a>
+        <a href="tel:+19203061330">920-306-1330</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms</a>
+      </div>
+    </footer>
+  </div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
